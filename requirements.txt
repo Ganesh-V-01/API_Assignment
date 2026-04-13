@@ -1,0 +1,7 @@
+openai
+groq
+google-generativeai
+cohere
+huggingface-hub
+python-dotenv
+requests
